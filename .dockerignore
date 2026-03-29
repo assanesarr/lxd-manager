@@ -1,0 +1,70 @@
+# =====================
+# Git
+# =====================
+.git
+.gitignore
+
+# =====================
+# Node.js
+# =====================
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+dist
+build
+
+# =====================
+# Go
+# =====================
+bin
+*.exe
+*.out
+*.test
+*.cache
+vendor
+
+# =====================
+# Environment / secrets
+# =====================
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# =====================
+# Docker
+# =====================
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# =====================
+# IDE / editors
+# =====================
+.vscode
+.idea
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# LXD / VM / cloud artifacts (important for your project)
+# =====================
+*.qcow2
+*.img
+*.iso
+lxd-backups
+instances
+snapshots
+
+# =====================
+# Temporary files
+# =====================
+tmp
+temp
+*.log
